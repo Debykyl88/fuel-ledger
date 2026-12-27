@@ -1,0 +1,8 @@
+vehicle,odometer_km,litres,full,missing_before
+BLUE,1000,45,true,false
+BLUE,1200,35,false,false
+BLUE,1500,60,true,true
+BLUE,1800,81,true,false
+BLUE,10,26,true,false
+BLUE,310,78,true,false
+BLUE,400,20,false,false
